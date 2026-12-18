@@ -1,0 +1,12 @@
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+/keystore.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+__pycache__/
+/promo/
+/dist/
