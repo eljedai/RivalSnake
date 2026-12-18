@@ -21,6 +21,8 @@
   </a>
 </p>
 
+https://github.com/user-attachments/assets/488313b5-a6c3-4d92-884f-e92102ae8487
+
 ## ¿Qué es RivalsSnake?
 
 RivalsSnake es un juego Android de **snake 360°**, pensado para una mano y partidas de dos o tres minutos. Tú eres **Esmeralda**; tu rival es **Rubí**, controlada por un bot.
